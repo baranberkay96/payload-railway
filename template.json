@@ -1,5 +1,5 @@
 {
-  "name": "Payload 3 CMS Website (Postgres, S3 Bucket)",
+  "name": "Payload CMS Website (Postgres, S3 Bucket)",
   "description": "Payload 3 + Next.js website: pages, posts, forms, SEO, media in a Bucket.",
   "category": "CMS",
   "tags": [
@@ -215,5 +215,6 @@
   },
   "buckets": [
     "Bucket"
-  ]
+  ],
+  "idSeed": "Payload 3 CMS Website (Postgres, S3 Bucket)"
 }

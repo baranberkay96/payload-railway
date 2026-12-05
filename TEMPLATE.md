@@ -1,10 +1,10 @@
-# Payload 3 CMS Website (Postgres, S3 Bucket): Railway template spec
+# Payload CMS Website (Postgres, S3 Bucket): Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Payload 3 CMS Website (Postgres, S3 Bucket)** |
+| Name | **Payload CMS Website (Postgres, S3 Bucket)** |
 | Description | Payload 3 + Next.js website: pages, posts, forms, SEO, media in a Bucket. (73 chars) |
 | Category | CMS |
 | Tags | payload, payloadcms, headless-cms, nextjs, website, postgres, s3, typescript |
